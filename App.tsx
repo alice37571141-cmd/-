@@ -288,7 +288,7 @@ const App = () => {
           <div className="mt-16 bg-white rounded-3xl overflow-hidden shadow-xl flex flex-col md:flex-row">
             <div className="md:w-1/2 relative min-h-[300px]">
               <img 
-                src="https://picsum.photos/800/600?random=4" 
+                src="https://image-cdn.learnin.tw/bnextmedia/image/album/2016-12/img-1481267885-28163.jpg?w=600&output=webp" 
                 alt="春水堂參訪" 
                 className="absolute inset-0 w-full h-full object-cover" 
               />

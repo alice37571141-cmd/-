@@ -77,7 +77,7 @@ export const SPEAKERS: Speaker[] = [
     role: "行銷資料科學講師",
     description: "教你把消費者的潛意識，畫成看得見的地圖。告別直覺通靈，建構「數據驅動」的決策大腦！掌握最新 VIBE CODING，用「日常對話」就能指揮 AI 寫程式。",
     expertise: ["資料探勘", "機器學習", "商業智慧", "社群網絡分析"],
-    imagePlaceholder: "https://picsum.photos/300/300?random=1" 
+    imagePlaceholder: "https://marketing.nchu.edu.tw/images/marketing_dept/introduction/teachers/arthur.png" 
   },
   {
     name: "黃文仙",
@@ -85,7 +85,7 @@ export const SPEAKERS: Speaker[] = [
     role: "品牌管理講師",
     description: "行銷戰場不在產品本身的功能，而在消費者的腦中！揭開「知覺行銷」秘密，教你利用感官與故事，操控消費者心中的價值天秤。",
     expertise: ["消費者情緒與行為", "廣告與促銷", "服務業行銷"],
-    imagePlaceholder: "https://picsum.photos/300/300?random=2"
+    imagePlaceholder: "https://marketing.nchu.edu.tw/images/marketing_dept/introduction/teachers/whh.png"
   },
   {
     name: "曾子安",
@@ -93,7 +93,7 @@ export const SPEAKERS: Speaker[] = [
     role: "職涯分享講師",
     description: "現任自由工作者/行銷專案執行。曾任奧美及在地創生團隊「島內散步」產品企劃。將分享如何運用「人生設計」思維，將看似混亂的嘗試，編織成獨一無二的職涯地圖。",
     expertise: ["奧美廣告經歷", "ATCC 全國季軍", "TED TALK 演講冠軍"],
-    imagePlaceholder: "https://picsum.photos/300/300?random=3"
+    imagePlaceholder: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC0KmIk5BEZ8BqA9HZI5SrugyKCRGGrYEGMA&s"
   }
 ];
 
